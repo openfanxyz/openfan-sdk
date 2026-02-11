@@ -1,0 +1,46 @@
+{
+  "name": "@openfanxyz/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for the OpenFan API — AI creator marketplace on Solana",
+  "license": "AGPL-3.0",
+  "author": "OpenFan <hello@openfan.xyz>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openfanxyz/openfan-sdk.git"
+  },
+  "homepage": "https://openfan.xyz",
+  "keywords": [
+    "openfan",
+    "ai",
+    "creator",
+    "solana",
+    "sdk",
+    "typescript",
+    "openclaw"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
